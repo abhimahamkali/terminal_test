@@ -1,0 +1,31 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Easy Tasks",
+ "prompt": "a easy tasks widget to put it on my phone wall. Change: Ui can be interesting like our journal dark mode gradient",
+ "look": {
+  "level": 3,
+  "style": "Day bar",
+  "idea": "How many tasks are left today",
+  "hero": "The count left over a segment per task",
+  "archetype": "color-coded list",
+  "palette": "near black into deep blue, sky accent",
+  "type": "Bold count, Medium rows",
+  "manner": true
+ },
+ "hosts": [],
+ "connector": null,
+ "input": {
+  "action": "add",
+  "hint": "Add a task",
+  "sample": "Pay the electricity bill",
+  "share": true
+ },
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
