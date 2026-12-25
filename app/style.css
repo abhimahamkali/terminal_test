@@ -1,3 +1,7 @@
+/* General Sans by Indian Type Foundry, free from fontshare.com. Its licence bars passing the files on, so fonts/ is not in git. */
+@font-face{font-family:"General Sans";src:url(fonts/general-sans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"General Sans";src:url(fonts/general-sans-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"General Sans";src:url(fonts/general-sans-600.woff2) format("woff2");font-weight:600;font-display:swap}
 /* TENDS Journal "Aura" tokens, dark theme. The page stays dark in both viewer themes. */
 :root{color-scheme:dark;--bg:#07090d;--surface:#12151c;--alt:#171b23;--raised:#1a1e27;--ink:#f3f5f8;--ink2:#a4acba;--ink3:#808998;--line:#20252f;--line2:#2c323e;--primary:#3d9bff;--night:#05070b;--on2:rgba(255,255,255,.72);--glass:rgba(255,255,255,.1);
 --sky:rgba(61,155,255,.14);--skyI:#8ac4ff;--mint:rgba(46,196,138,.14);--mintI:#6fe0b1;--sand:rgba(240,180,70,.14);--sandI:#f2c979;--peach:rgba(240,130,90,.14);--peachI:#f4a585;--lilac:rgba(130,130,240,.16);--lilacI:#b3b6ff;--rose:rgba(240,96,128,.14);--roseI:#ff9bb1;
@@ -7,12 +11,12 @@
 [data-tone=new]{--wash:#15132c;--bloom:#2c2766;--o1:#5a49d6;--o2:#8b7cf6;--o3:#2f6fe0}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg)}
-body{color:var(--ink);font:400 16px/1.5 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.1px;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+body{color:var(--ink);font:400 16px/1.5 "General Sans",system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 .sky{position:fixed;inset:0;z-index:-1;background:radial-gradient(70vmax 46vmax at 100% -8%,var(--bloom),transparent 70%),linear-gradient(var(--wash),var(--bg) 62%);opacity:.95}
 main{max-width:1120px;margin:auto;padding:calc(20px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) 130px max(20px,env(safe-area-inset-left,0px));display:grid;gap:20px}
 .load{color:var(--ink2);padding-top:30vh;text-align:center}
-h1{margin:0;font-weight:300;font-size:clamp(31px,8.4vw,44px);line-height:1.12;letter-spacing:-1.3px;text-wrap:balance}h1 b{font-weight:600}
-h2{margin:0;font-size:20px;line-height:26px;font-weight:500;letter-spacing:-.5px}h3{margin:0;font-size:16px;font-weight:600;letter-spacing:-.2px}
+h1{margin:0;font-weight:400;font-size:clamp(31px,8.4vw,44px);line-height:1.12;letter-spacing:-.6px;text-wrap:balance}h1 b{font-weight:600}
+h2{margin:0;font-size:20px;line-height:26px;font-weight:500;letter-spacing:-.2px}h3{margin:0;font-size:16px;font-weight:600;letter-spacing:-.2px}
 p{margin:0}.dim{color:var(--ink2)}.sm{font-size:14px;line-height:20px}.n{font-variant-numeric:tabular-nums}
 button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 button{cursor:pointer;border:0;background:none}
@@ -31,7 +35,7 @@ button{cursor:pointer;border:0;background:none}
 .aura>i{position:absolute;z-index:-1;border-radius:50%;filter:blur(46px);transform:translateZ(0)}
 .aura>i:nth-of-type(1){width:260px;height:260px;right:-70px;top:-100px;background:var(--o1);opacity:.75}.aura>i:nth-of-type(2){width:210px;height:210px;right:20%;bottom:-130px;background:var(--o2);opacity:.42}.aura>i:nth-of-type(3){width:200px;height:200px;left:-90px;bottom:-90px;background:var(--o3);opacity:.55}
 .gauge{position:relative;max-width:340px;width:100%;margin:auto}.gauge svg{display:block;width:100%;overflow:visible}.gauge>div{position:absolute;inset:auto 0 2px;text-align:center}
-.big{display:block;font-weight:300;font-size:clamp(38px,11.5vw,54px);line-height:1.05;letter-spacing:-2.4px;font-variant-numeric:tabular-nums}
+.big{display:block;font-weight:400;font-size:clamp(38px,11.5vw,54px);line-height:1.05;letter-spacing:-1px;font-variant-numeric:tabular-nums}
 .chips3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.chips3 div{background:var(--glass);border-radius:18px;padding:10px 12px;font-size:13px;color:var(--on2)}.chips3 b{display:block;color:#fff;font-weight:500;font-size:clamp(14px,4vw,17px);font-variant-numeric:tabular-nums}
 .aura .on2{color:var(--on2);font-size:14px}
 .quick{display:flex;gap:8px;background:var(--surface);border:1px solid var(--line2);border-radius:99px;padding:5px 5px 5px 20px}.quick:focus-within{border-color:var(--primary)}.quick input{flex:1;background:none;border:0;outline:0;font-size:16px}.quick .btn{min-height:46px;width:46px;padding:0;font-size:20px;flex:none}
@@ -50,7 +54,7 @@ input::placeholder,textarea::placeholder{color:var(--ink3)}
 .seg{display:flex;background:var(--alt);border-radius:99px;padding:4px}.seg label{flex:1;position:relative}.seg input{position:absolute;opacity:0;inset:0}.seg span{display:block;text-align:center;border-radius:99px;padding:10px 6px;font-size:14px;font-weight:500;color:var(--ink2);cursor:pointer}.seg input:checked+span{background:var(--ink);color:var(--bg)}.seg input:focus-visible+span{outline:2px solid var(--primary)}
 .pick{display:flex;gap:8px;overflow-x:auto;margin:0 -20px;padding:2px 20px;scrollbar-width:none}.pick label{position:relative;flex:none}.pick input{position:absolute;opacity:0}.pick span{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 15px;border-radius:99px;border:1px solid var(--line2);font-size:14px;font-weight:500;white-space:nowrap;cursor:pointer}.pick input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}.pick input:focus-visible+span{outline:2px solid var(--primary)}
 .f{display:grid;gap:6px;font-size:14px;color:var(--ink2)}.f input,.f select,.f textarea,.search{width:100%;min-height:52px;border-radius:14px;border:1px solid var(--line2);background:var(--alt);padding:12px 14px;font-size:16px;color:var(--ink)}.f textarea{min-height:88px;resize:vertical}.search{border-radius:99px;padding-left:20px;background:var(--surface)}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.amt input{font-size:40px;font-weight:300;letter-spacing:-1.5px;min-height:70px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.amt input{font-size:40px;font-weight:400;letter-spacing:-.6px;min-height:70px}
 dialog{border:0;padding:0;color:var(--ink);background:var(--raised);width:100%;max-width:560px;max-height:92dvh;margin:auto auto 0;border-radius:36px 36px 0 0;overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:rgba(0,0,0,.66)}
 dialog form,.sh{display:grid;gap:16px;padding:22px 20px calc(24px + env(safe-area-inset-bottom,0px))}.acts{display:flex;gap:10px}.acts .btn{flex:1}
 #dock{position:fixed;z-index:5;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;background:var(--raised);border:1px solid var(--line2);border-radius:99px;padding:6px}#dock[hidden]{display:none}
